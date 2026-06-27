@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.14 on win32)" generated="2026-06-27T11:14:44.023500" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Test" source="C:\Users\NEW\PycharmProjects\playwright_demo\tests\login_test.robot">
+<kw name="Open Test Browser" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-06-27T11:14:44.575383" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\NEW\\PycharmProjects\\playwright_demo\\results\\browser\\traces\\temp\\abb922ad-067b-4751-be13-3e9af24bdd4b"}</msg>
+<msg time="2026-06-27T11:14:44.629245" level="INFO">Starting Browser process C:\Users\NEW\PycharmProjects\playwright_demo\.venv\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:49424</msg>
+<msg time="2026-06-27T11:14:46.421713" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\NEW\\PycharmProjects\\playwright_demo\\results\\browser\\traces\\temp\\abb922ad-067b-4751-be13-3e9af24bdd4b"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=${HEADLESS}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-06-27T11:14:44.574072" elapsed="1.848072"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-06-27T11:14:46.426826" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-06-27T11:14:46.469613" level="INFO">Successfully created context. </msg>
+<msg time="2026-06-27T11:14:46.470151" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-06-27T11:14:46.422637" elapsed="0.047787"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-27T11:14:48.940795" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-27T11:14:46.472346" elapsed="2.468883"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:44.573014" elapsed="4.368495"/>
+</kw>
+<test id="s1-t1" name="Valid Login Test" line="11">
+<kw name="Verify Page Title" owner="common_keywords">
+<kw name="Get Title" owner="Browser">
+<msg time="2026-06-27T11:14:49.050319" level="INFO">Title: 'Swag Labs'</msg>
+<arg>==</arg>
+<arg>${expected_title}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-06-27T11:14:49.039781" elapsed="0.010670"/>
+</kw>
+<arg>Swag Labs</arg>
+<status status="PASS" start="2026-06-27T11:14:49.038560" elapsed="0.012045"/>
+</kw>
+<kw name="Login To Application" owner="login_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-27T11:14:49.056733" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-27T11:14:49.053077" elapsed="0.229161"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-27T11:14:49.284401" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-27T11:14:49.282587" elapsed="0.045427"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-27T11:14:49.329610" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-27T11:14:49.328379" elapsed="2.223943"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-06-27T11:14:49.051186" elapsed="2.501637"/>
+</kw>
+<kw name="Verify Login Success" owner="login_keywords">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-06-27T11:14:51.690921" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-27T11:14:51.553940" elapsed="0.137181"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:51.553325" elapsed="0.138052"/>
+</kw>
+<kw name="Take Failure Screenshot" owner="common_keywords" type="TEARDOWN">
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2026-06-27T11:14:53.428819" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2026-06-27T11:14:51.693348" elapsed="1.736029"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:51.692282" elapsed="1.737323"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:48.943446" elapsed="4.486699"/>
+</test>
+<kw name="Close Test Browser" owner="common_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-06-27T11:14:54.400859" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-27T11:14:53.456090" elapsed="0.944992"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:53.455254" elapsed="0.945993"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:14:44.027151" elapsed="10.374177"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Test" id="s1" pass="1" fail="0" skip="0">Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

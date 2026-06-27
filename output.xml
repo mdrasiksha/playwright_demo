@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.14 on win32)" generated="2026-06-27T11:03:48.546461" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\NEW\PycharmProjects\playwright_demo\test.robot">
+<test id="s1-t1" name="Open Google" line="5">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-06-27T11:03:50.133397" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\NEW\\PycharmProjects\\playwright_demo\\browser\\traces\\temp\\013ef427-4ba1-46f6-8c0b-d4271e1e703f"}</msg>
+<msg time="2026-06-27T11:03:50.446233" level="INFO">Starting Browser process C:\Users\NEW\PycharmProjects\playwright_demo\.venv\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:55308</msg>
+<msg time="2026-06-27T11:04:04.316042" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\NEW\\PycharmProjects\\playwright_demo\\browser\\traces\\temp\\013ef427-4ba1-46f6-8c0b-d4271e1e703f"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-06-27T11:03:50.129925" elapsed="14.186855"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-27T11:04:09.909536" level="INFO">Successfully initialized new page object and opened url: https://www.google.com</msg>
+<msg time="2026-06-27T11:04:09.910068" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>https://www.google.com</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-27T11:04:04.329448" elapsed="5.581183"/>
+</kw>
+<kw name="Get Title" owner="Browser">
+<msg time="2026-06-27T11:04:09.938553" level="INFO">Title: 'Google'</msg>
+<arg>==</arg>
+<arg>Google</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-06-27T11:04:09.911561" elapsed="0.027109"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-06-27T11:04:11.066147" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-27T11:04:09.939044" elapsed="1.127366"/>
+</kw>
+<status status="PASS" start="2026-06-27T11:03:50.128273" elapsed="20.939092"/>
+</test>
+<status status="PASS" start="2026-06-27T11:03:48.552714" elapsed="22.531872"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="1" fail="0" skip="0">Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
